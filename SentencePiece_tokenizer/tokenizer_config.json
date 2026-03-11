@@ -1,0 +1,9 @@
+{
+  "vocab_size": 31928,
+  "special_tokens": {
+    "unk_token": "[UNK]",
+    "pad_token": "[PAD]",
+    "bos_token": "[BOS]",
+    "eos_token": "[EOS]"
+  }
+}
